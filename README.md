@@ -15,7 +15,9 @@ The webpage initiates with a chose to the user on the content provided in the fl
 4. Sequencing Processing: Key steps in the bioinformatic pipelines used for metabarcoding DNA sequence processing. Metabarcoding end product: Taxonomy tables and metadata files.
 5. Data Analysis:The types of biodiversity data that each method can provide. End product: Biodiversity metrics and/or taxa abundance for generating essential variables and metadata files.
 6. Indicators: Descriptions of European policy frameworks and data management required for uploading reporting parameters to central biodiversity open access portals within relevant European policy frameworks. It is essential that thorough documentation is completed throughout the whole eDNA implementation process. Complete metadata is essential for successful eDNA studies that adhere to FAIR policies and are comparable.
-        
+
+The webpage is currently accessible at: https://jennifer1beatty.github.io/eDNA-biodiversity-framework/ 
+
 # Acknowledgements:
 This repository was created under the framework of the EU-project MARCO-BOLO. The MARCO-BOLO project is funded by the European Union under the Horizon Europe Programme, Grant Agreement No. 101082021 (MARCO-BOLO). Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them. UK participants in MARCO-BOLO are supported by the UKRI’s Horizon Europe Guarantee under the Grant No. 10068180 (MS); No. 10063994 (MBA); No. 10048178 (NOC).
 
