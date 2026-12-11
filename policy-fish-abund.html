@@ -147,17 +147,17 @@
     
     <h1 class="title">eDNA Interactive Framework</h1>
     <div>
-        <p> Each section represents a key decision point in the utilization of eDNA for biodiversity monitoring and provides example workflows. 
-            Click on the button for information on the choices involved in each step and for resources to guide decision making. 
+        <p> Each section represents a key stage in the utilization of eDNA for biodiversity monitoring and provides example workflows. 
+            Click on a button for information at the bottom of the screen on the choices involved in each step and for resources to guide decision making. 
             Thorough documentation and metadata is essential for successful eDNA studies that adhere to FAIR policies and are comparable.</p>
         <div>
              <ol>
-                 <li><b>Example User Case:</b> Selected example data types or policy questions for implementing eDNA based on previous work in the work package. The examples here are non-exhaustive and designed to guide users through the framework. </li>
+                 <li><b>Example User Cases:</b> Selected example data types or policy questions for implementing eDNA based on previous work in the work package. The examples here are non-exhaustive and designed to guide users through the framework. </li>
                 <li><b>Methodology:</b>  Information on the selectivity and readiness of environmental DNA methods for policy integration.  </li>
                 <li><b>Sample Processing:</b> Field and lab actions to generate DNA sequences for metabarcoding or to quantify nucleic acids. Metabarcoding end product: Metadata and raw sequence tables.</li>
                 <li><b>Sequencing Processing:</b> Key steps in the bioinformatic pipelines used for metabarcoding DNA sequence processing. Metabarcoding end product: Taxonomy tables and metadata files.</li>
                 <li><b>Data Analysis:</b> The types of biodiversity data that each method can provide. End product: Biodiversity metrics and/or taxa abundance for generating essential variables and metadata files.</li>
-                <li><b>Indicators:</b> Final formats, metadata schemas, and submission keys required for uploading reporting parameters to central biodiversity open access portals within relevant European policy frameworks.</li>
+                <li><b>Indicators:</b> Descriptions of european policy frameworks and data management required for uploading reporting parameters to central biodiversity open access portals within relevant European policy frameworks.</li>
             </ol>
         </div>
       </div>
@@ -195,7 +195,7 @@
         
         <!-- Suggested Method Column with Custom Arrows -->
         <div class="flow-column">
-            <div class="column-header">1. Example User Case</div>
+            <div class="column-header">1. Example User Cases</div>
             
             <button class="step-btn btn-blue" onclick="showContent('init-fishabund')">Initiative: Estimating fish and shellfish abundance</button>
        
@@ -234,6 +234,7 @@
         <!-- Sequence Processing -->
         <div class="flow-column">
             <div class="column-header">4. Sequence Processing</div>
+            <p> This stage not involved in quantifying nucleic acids</p>
         </div>
 
         <!-- Data Analysis -->
@@ -270,7 +271,7 @@
     
 <div id="init-fishabund" class="info-section">
         <div>
-            <h2>Estimating fish and shellfish abundance</h2>
+            <h2>1. Example User Cases: Estimating fish and shellfish abundance</h2>
             <p>Many fish and shellfish species are important ecologically and economically to European member states, thus monitoring their abundance is an essential component of monitoring frameworks. The application of qPCR and ddPCR is especially relevant for these initiatives as it allows for quantifying the abundance of target fish and shellfish taxa.
             </p>
         </div>
@@ -301,6 +302,7 @@
             <ul>
                 <li><a href="https://doi.org/10.1002/edn3.94"> Spear et al. 2020 </a> </li>
                 <li><a href="https://doi.org/10.1016/j.ecolind.2024.112384 "> Fowler et al. 2024 </a> </li>
+                <li>Demonstrating the potential for using multi-species composition methods in addition to quantitative PCR methods: <a href="https://doi.org/10.1093/icesjms/fsae097"> Guri et al. 2024</a> </li>
             </ul>
         </div>
     </div>
@@ -309,15 +311,15 @@
 
     <div id="ddpcr-qpcr" class="info-section">
         <div>
-            <h2>Quantifying Nucleic Acids</h2>
-            <p>Quantitative PCR (qPCR) and digital PCR (dPCR) are best for targeted species monitoring (e.g., invasive pests or highly endangered target species) where quantitative sensitivity is paramount. Both yield information on the presence and abundance of specific targeted taxa or species. qPCR involves measuring fluorescence signals after each cycle and comparing the fluorescence signal to a reference standard curve with dilutions of known quantity of DNA. dPCR separates the sample into many droplets and outputs how many droplets had positive reactions. Both methods involve extracting DNA from the environment and amplifying DNA regions of highly specified taxonomic groups using qPCR and dPCR machines. 
+            <h2>2. Methodology: Quantifying Nucleic Acids</h2>
+            <p>Quantitative PCR (qPCR) and digital PCR (dPCR) are best for targeted species monitoring (e.g., invasive pests or highly endangered target species) where quantitative sensitivity is paramount. Both yield information on the presence and abundance of specific targeted taxa or species. The end product is the amount of nucleic acid per unit volume, which is often correlated to species abundance and sometimes correlated to species biomass. qPCR involves measuring fluorescence signals after each cycle and comparing the fluorescence signal to a reference standard curve with dilutions of known quantity of DNA. dPCR separates the sample into many droplets and outputs how many droplets had positive reactions. Both methods involve extracting DNA from the environment and amplifying DNA regions of highly specified taxonomic groups using qPCR and dPCR machines. 
             The fluorescent dye chosen can be general to all DNA present, or a fluorescent probe attached to a specific DNA sequence. The general dye is less expensive but less sensitive. It’s also possible to use multiple probes for up to 5 targets at time in multiplex PCR. 
             </p>
         </div>
           <div>
             <h3>Pros:</h3>
             <ul>
-                <li> Generates abundance and detailed taxonomic information of target organisms </li>
+                <li> Generates abundance of nucleic acids and detailed taxonomic information of target organisms </li>
                 <li> Relatively quick and non-invasive compared to traditional microscopy or counting techniques</li>
             </ul>
        </div>
@@ -356,7 +358,7 @@
   
     <!-- Sample Processing -->
      <div id="sampling" class="info-section">
-        <h2>Sample collection</h2>
+        <h2>3. Sample Processing: Sample collection</h2>
         <p>Sampling plans will vary depending on the target organisms and policy initiatives. Consistency in all steps of sample collection is necessary for reproducibility across studies. Quality metadata ensures that sampling efforts are properly documented and are necessary for submission into data archives. </p>
          <div>
            <h3>Importance elements to consider are: </h3>
@@ -391,7 +393,7 @@
     </div>
     
    <div id="dna-extraction" class="info-section">
-       <div> <h2>DNA Extraction</h2>
+       <div> <h2>3. Sample Processing: DNA Extraction</h2>
         <p>DNA can be extracted using commercial kits or from personal lab protocols. Some testing may be required to optimize for organisms of choice, as different cell types may be more difficult to break apart for extraction. Following extraction, magnetic bead cleanups can ensure the quality of DNA is adequate. The whole process must be conducted in a lab space that is free from contamination, ideally in a PCR-hood to isolate quality yields. 
         There are extraction kits that are specific for water analysis, but if benthic species are targeted or if particle attached organisms are of interest, DNA extraction kits designed for soil may be better suited. These kits typically account for possible PCR inhibitors present in higher abundance in particles or soil. 
         </p>
@@ -410,14 +412,14 @@
     
     <div id="pcr-primers" class="info-section">
         <div>
-            <h2>PCR Primers</h2>
-            <p> PCR primers determine which sequences of DNA will be replicated during the PCR runs, and impact the sequencing platform used. Primers for metabarcoding  target general groups of organisms while qPCR/dPCR use target primers for specific taxa groups or species. Primers for qPCR/dPCR must be carefully selected and tested to ensure proper amplification. Blank sample controls and positive DNA controls are important to include in PCR runs.
+            <h2>3. Sample Processing: PCR Primers</h2>
+            <p> PCR primers determine which sequences of DNA will be replicated during the PCR runs, and depend on the data generation platform used. In metabarcoding, primers are used to amplify a targeted region of DNA from taxonomic groups prior to sequencing, whereas  qPCR/dPCR use target-specific primers to detect and quantify particular taxa. Primers for qPCR/dPCR must be carefully designed and thoroughly validated to ensure proper amplification. Blank sample controls and positive DNA controls are important to include in PCR runs.
             </p>
         </div>
                <div>
             <h3>General resources:</h3>
             <ul>
-               <li> MARCO-BOLO WP2.2 Table 1 comparison of primers <a href=" https://github.com/MadsRJ/MBO_WP2_Tables/"> WP2.2 Table 1</a> </li>
+               <li> MARCO-BOLO Deliverable 2.2: <a href="https://marcobolo-project.eu/wp-content/uploads/2026/02/MBO_D2.2_Jan-2026.pdf">"Datasets, databases and softwares/pipelines facilitating the implementation of eDNA-based monitoring." </a>, Table 1 comparison of primers: <a href=" https://github.com/MadsRJ/MBO_WP2_Tables/"> WP2.2 Table 1</a> </li>
             </ul>
        </div>
         <div>
@@ -432,7 +434,7 @@
     
     <div id="sequencing-platforms" class="info-section">
         <div>
-            <h2>Data Generation Platforms</h2>
+            <h2>3. Sample Processing: Data Generation Platforms</h2>
             <p>For qPCR and dPCR, both technologies yield the abundance of target taxa but the process of obtaining the data is different.</p>
         </div>
         <div>
@@ -457,8 +459,8 @@
   
    <div id="biodiversity-metrics" class="info-section">
         <div>
-            <h2>Biodiversity Metrics</h2>
-            <p>Biodiversity can be assessed at different scales. Alpha diversity indices quantify species diversity and species evenness in one given area. Beta community variation compares community diversity between two areas. Multi-metric indices incorporate taxonomic species diversity and evenness and other metrics to one value for comparison.</p>
+            <h2>5. Data Analysis: Biodiversity Metrics</h2>
+            <p>Biodiversity can be assessed at different scales. Alpha diversity indices quantify species diversity and species evenness in one given area. Beta community variation compares community diversity between two areas. Multi-metric indices incorporate taxonomic species diversity and evenness and other metrics to one value for comparison. Functional diversity addresses the role each taxa plays in the ecosystem.</p>
         </div>
         <div>
            <h3> Alpha diversity indices:</h3>
@@ -501,14 +503,14 @@
             </ul> 
             <h3> Functional richness/diversity:</h3>
             <ul>
-               <li> </li>
+               <li> Tools such as FAPROTAX allow for functional annotation of prokaryotic taxa from 16S sequences, expanding on taxonomic biodiversity measurements. <a href="https://doi.org/10.1126/science.aaf4507">Louca et al. 2016</a>, <a href="https://doi.org/10.1038/s41597-026-08461-z">FAPROTAX2-db- Porch et al. 2026</a> </li>
             </ul> 
         </div> 
         <div>
            <h3>  Resources:</h3>
             <ul>
                <li> vegan R package for calculating diversity: <a href="https://doi.org/10.32614/CRAN.package.vegan "></a> vegan </li>
-               <li> MARCO-BOLO T2.1, T2.3: <a href=""></a> </li>
+                <li> MARCO-BOLO Deliverables <a href="https://marcobolo-project.eu/wp-content/uploads/2024/08/MBO_D2.1_Jun-2024.pdf">2.1 “Report on meta-analysis of the performance of eDNA-based approaches and associated optimal diversity indices for biodiversity observations.”</a>, and <a href="https://marcobolo-project.eu/wp-content/uploads/2026/02/MBO_D2.3_Jan-2026.pdf">2.3 "Final report on the congruence between traditional and eDNA-based biodiversity observations, and their robustness across bioinformatics issues and diversity metrics.",v1.0</a> </li>
             </ul> 
             <h3>  Resources for specialists:</h3>
             <ul>
@@ -523,7 +525,7 @@
 
      <div id="taxa-abund" class="info-section">
         <div>
-            <h2>Taxa Abundance</h2>
+            <h2>5. Data Analysis: Taxa Abundance</h2>
             <p>After targeted PCR assays, nucleic acid copy abundance must be quantified to be placed in proper archives. Computer programs are available to process the data, but care must be taken for appropriate parameters. First, background fluorescent noise must be filtered from the fluorescent data. For qPCR, the quantification cycle of detection for each sample is determined and missing values are addressed. Then the fluorescence values are compared to the standard dilution curve to determine the amount of starting DNA template was present. For dPCR, since the sample is diluted to droplets of one nucleotide, sequence abundance is calculated by how many droplets had fluorescence signal amplification. A poisson correction is applied to account for droplets that may have more than one reaction. Proper documentation of data manipulation is essential for metadata. Final abundances must be placed into proper archives.</p>
         </div>
         <div>
@@ -534,17 +536,11 @@
                 <li> dPCR metadata guidelines: <a href="https://doi.org/10.1093/clinchem/hvaa125"> Hugget et al. 2013</a></li>  
             </ul> 
         </div> 
-        <div>
-           <h3> Data archives:</h3>
-            <ul>
-               <li> Ocean Biodiversity Information System (OBIS): <a href=" https://obis.org/">OBIS</a> </li>
-               <li> European Nucleotide Archive (ENA): <a href="https://www.ebi.ac.uk/ena/browser/home"> ENA</a>  </li> 
-            </ul> 
-        </div> 
     </div>
+
     <div id="submit-taxa" class="info-section">
         <div>
-            <h2>Submit presence/absence data</h2>
+            <h2>5. Data Analysis: Submit presence/absence data</h2>
             <p>
             For quantified nucleic acids (qPCR/dPCR), presence/absence data with corresponding metadata should be uploaded to data repositories.
             </p>
@@ -557,12 +553,13 @@
             </ul> 
         </div> 
     </div>
+
     <!-- Policy Initiatives -->
     <div id="eovs" class="info-section">
         <div>
-            <h2>EVs (Essential Variables)</h2>
+            <h2>6. Indicators: Essential Variables (EVs)</h2>
             <p>Essential Ocean Variables (EOVs) are defined by the Global Ocean Observing System (GOOS) to have priority measurements among national and regional monitoring systems. EOVs are the observations that can be integrated into monitoring programs to observe long-term change in ecosystems. Some of the Biology and Ecosystem (BioEco) EOVs are well suited for the application of eDNA.
-            Essential Biological Variables (EBVs) are developed by the Group on Earth Observations Biodiversity Observation Network (GEO BON). </p>
+            Essential Biological Variables (EBVs) are developed by the Group on Earth Observations Biodiversity Observation Network (GEO BON), and many have potential links to eDNA observations. However, EBVs have a spatial and temporal scale that necessitates consistent monitoring over time.</p>
         </div>
         <div>
            <h3> Resources:</h3>
@@ -579,6 +576,8 @@
             </ul> 
             <h3> Examples:</h3>
              <ul>
+                 <li> Data requirements for EOVs and EBVs: <a href="https://doi.org/10.3389/fmars.2018.00211 ">Muller-Karger et al. 2018 </a> </li>
+               <li> MARCO-BOLO Deliverables <a href="https://marcobolo-project.eu/wp-content/uploads/2024/08/MBO_D2.1_Jun-2024.pdf">2.1 “Report on meta-analysis of the performance of eDNA-based approaches and associated optimal diversity indices for biodiversity observations.”</a> Appendix IV (EBV) and Appendix V (EOV) suitability tables. And <a href="https://marcobolo-project.eu/wp-content/uploads/2026/02/MBO_D2.4_Jan-2026.pdf">2.4 " Final report on the definition of eDNA-based Essential Variables with associated eDNA-based EOV datasets and efficiency of eDNA for detecting/quantifying marine taxa/species of interest." </a> Appendix II (examples of eDNA based EOVs) <a href="  https://github.com/pcjunger/MBO-eDNA-EOVs-EBVs"> Appendix tables </a> </li>
                <li> Junger et al. preprint </li> 
             </ul> 
         </div>
@@ -586,7 +585,7 @@
 
     <div id="wfd" class="info-section">
         <div>
-            <h2>WFD (Water Framework Directive)</h2>
+            <h2>6. Indicators: Water Framework Directive (WFD)</h2>
             <p>The Water Framework Directive (WFD) is a policy initiative by the European Commission to protect and restore water health. It describes monitoring requirements and criteria for assessing the health of water bodies. It requires assessing ecological status of water bodies through Biological Quality Elements (BQEs) to categorize ecosystems health into classes from bad to high.</p>
         </div>
         <div>
@@ -605,7 +604,7 @@
     </div>
         <div id="msfd" class="info-section">
         <div>
-            <h2>MSFD (Marine Strategy Framework Directive)</h2>
+            <h2>6. Indicators: Marine Strategy Framework Directive (MSFD)</h2>
             <p>The Marine Strategy Framework Directive is focused specifically on achieving and protecting the health of marine waters. MSFD defines descriptors used to qualitatively describe healthy marine systems.</p>
         </div>
         <div>
@@ -635,22 +634,23 @@
 
     <div id="data-manage" class="info-section">
         <div>
-            <h2>Data Management</h2>
-            <p>Final formats, metadata schemas, and submission keys required for uploading reporting parameters to central biodiversity open access portals.</p>
+            <h2>6. Indicators: Data Management</h2>
+            <p>Biodiversity data generated must be standardized and metadata must be in Darwin Core so that it can be integrated into biodiversity infrastructures. </p>
         </div>
          <div>
             <h3> Where to place data:</h3>
              <ul>
                <li> Global Biodiversity Information Facility (GBIF): <a href="https://doi.org/10.35035/doc-vf1a-nr22 ">Abarenkov et al. 2023</a></li>
+                <ul> <li>Has a BioEco Metadata Portal with tools to support data submission</li></ul>
                <li> Ocean Biogeographic Information System (OBIS): <a href="https://doi.org/10.3897/BDJ.5.e10989  ">De Pooter et al. 2017 </a></li>
-                <ul>
-            <h3>Resources</h3>
+               <ul> <li>Has an IOC-OBIS metadata tool to support data submission</li></ul>
+            </ul>
+            <h3>Resources:</h3>
             <ul>
                 <li> Data requirements for EOVs and EBVs: <a href="https://doi.org/10.3389/fmars.2018.00211 ">Muller-Karger et al. 2018</a></li>
             </ul>
-     </div>
+         </div>
     </div>
-
 
     <!-- Navigation Script -->
     <script>
